@@ -1,0 +1,11 @@
+#gallery {
+    display: flex;
+    gap: 16px;
+    list-style: none;
+}
+
+.gallery-img {
+    width: 200px;
+    height: 100px;
+    outline: 4px solid red;
+}
